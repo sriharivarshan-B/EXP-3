@@ -1,102 +1,145 @@
-## EXPERIMENT NO. 3 – STAIRCASE WIRING
+# EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | **B Sri Harivarshan** | **Reg. No.:** | **26018662** |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | **01-12-2026** | **Batch / Section:** | **26ODJ088** |
 
 ---
 
 ## AIM
 
-To control the status of the given lamp by using two-way switches.
+To study the half wave and full wave bridge rectifiers with and without filter and to observe their input and output waveforms using Proteus.
 
-## APPARATUS REQUIRED
+## COMPONENTS AND EQUIPMENT REQUIRED
 
-| S. No. | Name of the apparatus | Range / Type | Quantity |
-|:---:|:---:|:---:|:---:|
-| 1 | Incandescent lamp | 60 W | 1 No. |
-| 2 | Lamp holder | Pendant type | 1 No. |
-| 3 | SPDT switch | 230 V, 5 A | 2 Nos. |
-| 4 | Wires | 1/18" | As required |
-| 5 | PVC pipe | 1/4" | As required |
-| 6 | Wooden board | — | 1 No. |
-| 7 | Round block | — | 1 No. |
-| 8 | Simulation software | Proteus Design Suite | 1 |
+| S. No. | Components / Equipment |
+|:---:|:---|
+| 1 | Diodes |
+| 2 | Resistor (load) |
+| 3 | Capacitors (filter) |
+| 4 | Step-down transformer |
+| 5 | Voltmeter |
+| 6 | Ammeter |
+| 7 | Breadboard |
+| 8 | CRO |
+| 9 | Connecting wires |
+| 10 | Simulation software – Proteus Design Suite |
 
 ## THEORY
 
-- A two-way switch is installed near the first step of the stairs. The other two-way switch is installed at the upper part where the stairs end.
-- The light point is provided between the first and last stair at an adequate location and height. If the light is switched on by the lower switch, it can be switched off by the switch at the top, or vice versa.
-- The circuit can also be used in places like a bedroom, where the person need not walk back to the place from where the light was switched on in order to switch it off.
-- Two numbers of two-way switches are used for this purpose. The supply is given to the switch at the short-circuited (common) terminal.
-- The connection to the light point is taken from the similar short-circuited (common) terminal of the second switch. The other two independent terminals of each switch are connected through cables.
+A rectifier changes AC to DC and is an essential part of a power supply. The unique property of a diode, permitting current to flow in only one direction, is utilised in rectifiers.
+
+### Half wave rectifier
+
+Mains supply is applied to the primary of the step-down transformer. All the positive half cycles of the stepped-down AC supply pass through the diode and all the negative half cycles are eliminated. The peak value of the output voltage is less than the peak value of the input voltage by about 0.6 V because of the voltage drop across the diode. For a half wave rectifier, **Vrms = Vm/2** and **Vdc = Vm/π**, where Vrms is the RMS value of the output, Vdc is the average value of the output and Vm is the peak value of the output.
+
+### Full wave bridge rectifier
+
+During the positive half cycle of the secondary voltage, diodes D1 and D3 are forward biased and D2 and D4 are reverse biased, so current flows through the secondary winding, D1, the load resistor and D3. During the negative half cycle, D2 and D4 are forward biased and D1 and D3 are reverse biased, so current flows through the secondary winding, D2, the load resistor and D4. In both half cycles the current through the load resistor is in the same direction. The peak output voltage is less than the peak input voltage by about 1.2 V due to the drop across two diodes. For a full wave bridge rectifier, **Vrms = Vm/√2** and **Vdc = 2Vm/π**.
+
+### Filters
+
+All rectifier outputs contain a considerable amount of ripple in addition to the DC component. To remove the AC components, a filter is connected at the output of the rectifier. Capacitor input, choke input, RC, CRC, LC and CLC filters are commonly used; the capacitor input filter is the simplest and cheapest. A high-value capacitor C is connected in shunt with the load resistor RL. The capacitor charges to the peak voltage when a half cycle appears at the output. After the peak, the capacitor discharges slowly through RL, since the diode is reverse biased by the capacitor voltage. Before the capacitor voltage drops substantially, the next output cycle arrives and the capacitor recharges to the peak.
 
 ## PROCEDURE
 
-1. Place the accessories on the wiring board as per the circuit diagram.
-2. Place the PVC pipe and insert two wires into the PVC pipe.
-3. Take one wire; connect one end to the phase side and the other end to the middle (common) point of SPDT switch 1.
-4. The upper point of SPDT switch 1 is connected to the lower point of SPDT switch 2.
-5. The lower point of SPDT switch 1 is connected to the upper point of SPDT switch 2.
-6. Another wire is taken through the PVC pipe, and the middle (common) point of SPDT switch 2 is connected to one end of the lamp holder.
-7. The other end of the lamp holder is connected to the neutral line.
-8. Screw the accessories on the board and switch on the supply.
-9. Test the circuit for all possible combinations of switch positions.
+1. Wire up the half wave rectifier circuit without capacitor after testing all the components.
+2. Switch on the mains supply. Observe the transformer secondary voltage waveform and the output voltage waveform across the load resistor simultaneously on the CRO.
+3. Connect the capacitor filter across the load and observe the waveforms. Repeat for different capacitor values.
+4. Repeat the above steps for the full wave bridge rectifier.
+5. Simulate both rectifiers, with and without filter, in Proteus and capture the input and output waveforms on the virtual oscilloscope.
 
-## A. DIRECT CONNECTION
+## CIRCUIT DIAGRAMS
 
-### Circuit diagram
+### Half wave rectifier without filter
 
-*[ Insert the direct connection circuit diagram here ]*
+<img width="834" height="572" alt="image" src="https://github.com/user-attachments/assets/9b18d72c-be2e-4581-a660-a5bf5aeda17d" />
 
-**Figure 1:** Staircase wiring – direct connection
+**Figure 1:** Half wave rectifier without filter
 
-### Tabulation 1: Truth table – direct connection
+### Half wave rectifier with filter
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+<img width="805" height="665" alt="image" src="https://github.com/user-attachments/assets/4aee4549-7135-40ae-bc7c-9c50c6a84178" />
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+**Figure 2:** Half wave rectifier with filter
 
-## B. CROSS CONNECTION
+### Full wave bridge rectifier without filter
 
-### Circuit diagram
+<img width="977" height="575" alt="image" src="https://github.com/user-attachments/assets/db6a2aed-0225-4cfc-8e0b-da6072d12b80" />
 
-*[ Insert the cross connection circuit diagram here ]*
+**Figure 3:** Full wave bridge rectifier without filter
 
-**Figure 2:** Staircase wiring – cross connection
+### Full wave bridge rectifier with filter
 
-### Tabulation 2: Truth table – cross connection
+<img width="707" height="718" alt="image" src="https://github.com/user-attachments/assets/aff1a315-537f-4e5d-b101-a9cc6aff8e25" />
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+**Figure 4:** Full wave bridge rectifier with filter
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+## SIMULATION AND WAVEFORMS USING PROTEUS
 
-## SIMULATION USING PROTEUS
+Build each rectifier in Proteus, with and without the capacitor filter. Use the virtual oscilloscope to display the input (secondary) and output waveforms together, and paste the screenshots below.
 
-Build both the direct and cross connection circuits in Proteus using an AC source, two SPDT switches and a lamp. Run the simulation for each switch combination and paste screenshots showing the lamp ON and OFF states.
+### Half wave rectifier without filter – waveform
 
-### A. Direct connection – simulation
+<img width="1100" height="702" alt="image" src="https://github.com/user-attachments/assets/d590e8ea-1c12-453f-942c-a6ed750dc24e" />
 
-*[ Paste the Proteus direct connection simulation screenshot here ]*
+**Figure 5:** Proteus waveform – half wave rectifier without filter
 
-**Figure 3:** Proteus simulation – direct connection
+### Half wave rectifier with filter – waveform
 
-### B. Cross connection – simulation
+<img width="1373" height="875" alt="image" src="https://github.com/user-attachments/assets/ee3f0820-4ff6-4e59-9c59-8e9616918139" />
 
-*[ Paste the Proteus cross connection simulation screenshot here ]*
+**Figure 6:** Proteus waveform – half wave rectifier with filter
 
-**Figure 4:** Proteus simulation – cross connection
+### Full wave bridge rectifier without filter – waveform
+
+<img width="1095" height="704" alt="image" src="https://github.com/user-attachments/assets/abaa30a2-7869-4e77-ae07-6511a4fffd50" />
+
+**Figure 7:** Proteus waveform – full wave bridge rectifier without filter
+
+### Full wave bridge rectifier with filter – waveform
+
+<img width="1100" height="697" alt="image" src="https://github.com/user-attachments/assets/bd117524-235f-4bbf-98b9-777e13ec63de" />
+
+**Figure 8:** Proteus waveform – full wave bridge rectifier with filter
+
+## FORMULAE
+
+### A. Half wave rectifier
+
+- Average (DC) voltage: **Vdc = Vm / π**
+- Average (DC) current: **Idc = Im / π**
+- RMS voltage: **Vrms = Vm / 2**
+- RMS current: **Irms = Im / 2**
+- Ripple factor: **γ = √[(Vrms / Vdc)² − 1] = 1.21**
+- Rectification efficiency: **η = Pdc / Pac × 100 = (Idc² RL) / (Irms² RL) × 100 = 40.6 %**
+- Form factor: **FF = Vrms / Vdc = 1.57**
+- Peak factor: **PF = Vm / Vrms = 2**
+- Peak inverse voltage: **PIV = Vm**
+
+### B. Full wave bridge rectifier
+
+- Average (DC) voltage: **Vdc = 2Vm / π**
+- Average (DC) current: **Idc = 2Im / π**
+- RMS voltage: **Vrms = Vm / √2**
+- RMS current: **Irms = Im / √2**
+- Ripple factor: **γ = √[(Vrms / Vdc)² − 1] = 0.482**
+- Rectification efficiency: **η = Pdc / Pac × 100 = (Idc² RL) / (Irms² RL) × 100 = 81.2 %**
+- Form factor: **FF = Vrms / Vdc = 1.11**
+- Peak factor: **PF = Vm / Vrms = √2 = 1.414**
+- Peak inverse voltage: **PIV = Vm**
+
+### C. With capacitor filter
+
+- Half wave: **γ = 1 / (2√3 f C RL)**
+- Full wave bridge: **γ = 1 / (4√3 f C RL)**
+
+### D. Regulation
+
+- **% Regulation = (VNL − VFL) / VFL × 100**
+
+Vm – peak output voltage; Im – peak load current (Im = Vm / RL); RL – load resistance; f – supply frequency (50 Hz); C – filter capacitance; VNL – no-load voltage; VFL – full-load voltage.
 
 ## RESULT
 
-Thus, the staircase wiring was connected and tested for both direct and cross connections, and the lamp was controlled from two different places using two-way switches.
+Thus, the input and output waveforms of the half wave and full wave bridge rectifiers with and without filter were observed using Proteus.
